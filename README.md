@@ -4,6 +4,8 @@ Two friends want to look at the Moon together for ten minutes. One is in Seoul. 
 
 [Try the planner](https://malsa-dev.github.io/pass-the-moon/)  /  [Check the calculation](tools/evidence.md)
 
+![The first call connects Seoul to London and the second connects London to New York. Both last ten minutes.](demo/relay.png)
+
 ## A one-minute experiment
 
 1. Open the example for **20 January 2027 UTC**. Choose **Why these times?**. The common sky window runs from 04:11 to 04:24 in New York. The first permitted call there starts at 05:00. There are four ways to fit ten minutes into that window, and none fit both friends’ hours.

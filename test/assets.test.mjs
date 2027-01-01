@@ -37,3 +37,18 @@ test('page references and control IDs resolve uniquely',()=>{
     }
   }
 });
+
+test('the social card and the worked example share one full-size screenshot',()=>{
+  const meta=key=>page.match(new RegExp('<meta property="og:'+key+'" content="([^"]+)"'))?.[1];
+  const rootURL=new URL(meta('url'));
+  const preview=new URL(meta('image'));
+  assert.equal(preview.origin,rootURL.origin);
+  assert.equal(preview.pathname,rootURL.pathname+'demo/relay.png');
+  const frame=data('demo/relay.png');
+  assert.equal(frame.toString('hex',0,8),'89504e470d0a1a0a');
+  assert.equal(meta('image:type'),'image/png');
+  assert.equal(Number(meta('image:width')),frame.readUInt32BE(16));
+  assert.equal(Number(meta('image:height')),frame.readUInt32BE(20));
+  assert.ok(['Seoul','London','New York'].every(city=>meta('image:alt').includes(city)));
+  assert.ok(read('README.md').includes('](demo/relay.png)'));
+});
