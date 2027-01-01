@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "story": {
+    "from": "seoul",
+    "to": "nyc",
+    "via": [
+      "london",
+      "lisbon"
+    ],
+    "day": "2027-01-20",
+    "hours": {
+      "seoul": "both",
+      "nyc": "both",
+      "london": "late",
+      "lisbon": "late"
+    },
+    "busy": {},
+    "change": {
+      "london": [
+        [
+          1209,
+          1210
+        ]
+      ]
+    }
+  },
+  "clouds": {
+    "from": "manila",
+    "to": "bangkok",
+    "via": [
+      "singapore",
+      "seoul",
+      "taipei"
+    ],
+    "hours": {
+      "manila": "both",
+      "bangkok": "both",
+      "singapore": "both",
+      "seoul": "both",
+      "taipei": "both"
+    },
+    "busy": {}
+  }
+}

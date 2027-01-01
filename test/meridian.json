@@ -1,0 +1,112 @@
+{
+  "startUTC": "2027-01-20T00:00:00.000Z",
+  "samplesPerCity": 1441,
+  "cityMinutes": 5764,
+  "bodyPositions": 11528,
+  "maxError": {
+    "moonAlt": 0.0010177991986068946,
+    "moonAz": 0.004484707203914695,
+    "solarAlt": 0.0005761200840677105,
+    "lightPctPoints": 0.000314394577557664
+  },
+  "thresholdDisagreements": {
+    "moonAlt": 0,
+    "solarAlt": 0,
+    "light": 0,
+    "combined": 0
+  },
+  "sites": {
+    "seoul": {
+      "sources": [
+        {
+          "file": "seoul-301.json",
+          "version": "1.2",
+          "dataSha256": "5703c61d6c507fd1caa52c4d18e836258373d0570d5de13a7d8fd55f1324ee60"
+        },
+        {
+          "file": "seoul-10.json",
+          "version": "1.2",
+          "dataSha256": "727110f6e990effc69c8c743d4a74c46173344bcfa62598df70300cf92a89b34"
+        }
+      ],
+      "passesAtMinutesInclusive": [
+        [
+          551,
+          1219
+        ]
+      ]
+    },
+    "nyc": {
+      "sources": [
+        {
+          "file": "nyc-301.json",
+          "version": "1.2",
+          "dataSha256": "6583de0065b8c9afea779e95473182606241a530182683fd3825a4db027bd3bb"
+        },
+        {
+          "file": "nyc-10.json",
+          "version": "1.2",
+          "dataSha256": "2b995c4dc43f1cf8a71bc7f841a31d3b118ab4ba21bc6d9788fd414eb38d1f34"
+        }
+      ],
+      "passesAtMinutesInclusive": [
+        [
+          0,
+          564
+        ],
+        [
+          1349,
+          1440
+        ]
+      ]
+    },
+    "london": {
+      "sources": [
+        {
+          "file": "london-301.json",
+          "version": "1.2",
+          "dataSha256": "d8d2fd08c1e368b74576a19a8190bc6793b487a20bb867b011e9a56c30d1461e"
+        },
+        {
+          "file": "london-10.json",
+          "version": "1.2",
+          "dataSha256": "ce26a52e8246e70b422454061a67a1eafb16b4be379457439eef53bc302efe93"
+        }
+      ],
+      "passesAtMinutesInclusive": [
+        [
+          0,
+          288
+        ],
+        [
+          1027,
+          1440
+        ]
+      ]
+    },
+    "lisbon": {
+      "sources": [
+        {
+          "file": "lisbon-301.json",
+          "version": "1.2",
+          "dataSha256": "fcaccc9fd7fccc6088f4279a96285c035ca6bb0c64ffe108b5d4106392d86d01"
+        },
+        {
+          "file": "lisbon-10.json",
+          "version": "1.2",
+          "dataSha256": "706e1f9302ffb416a769cf89d7f2d712817cc9a2192ac84f70f94bf5ae783fcf"
+        }
+      ],
+      "passesAtMinutesInclusive": [
+        [
+          0,
+          288
+        ],
+        [
+          1094,
+          1440
+        ]
+      ]
+    }
+  }
+}

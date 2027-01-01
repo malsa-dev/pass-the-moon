@@ -1,0 +1,14 @@
+{
+  "name": "pass-the-moon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A two-call lunar relay for people on different clocks.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test --test-concurrency=1"
+  }
+}
